@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <title>JavaScript MCQ Test</title>
+<style>
+    body {
+        background-color: rgb(76, 129, 175);
+        font-family:  Arial;
+        padding: 40px;
+    }
+    .hidden {
+        display: none;
+    }
+    .question {
+       color: rgb(18, 19, 20);
+       background-color: rgb(104, 153, 221);
+        margin-bottom: 10px;
+        padding: 20px;
+        border: 4px solid #161111;
+        border-radius: 10px;
+    }
+</style>
+</head>
+<body>
+
+<center><h1>StratFord High School</h1><br>
+  <h2>PHYSICS</h2><br>
+  Pre Board Exam 2025-2026<br>
+<h3>section A<br>
+Multiple choice Question<br>
+class ix</h3><br>
+<h5>prepared by: Sir Khaleeq Ahmed
+</h5>
+
+<!-- USER NAME INPUT -->
+<label><h1> <b>Enter Your Name:</b></h1> </label>
+<input type="text" id="username" placeholder="Your name here...">
+<button onclick="startQuiz()">Start Quiz</button>
+
+<br><br>
+
+<!-- QUIZ AREA -->
+<div id="quizArea" class="hidden"></div>
+
+<!-- SUBMIT BUTTON -->
+<button id="submitBtn" class="hidden" onclick="submitQuiz()">Submit Test</button>
+
+<!-- RESULT AREA -->
+<h3 id="result" class="hidden"></h3>
+</center>
+<script>
+let mcqs = [
+  {
+    q:            "        5.00 has      ",
+    options: ["1 significant figure", "2 significant figudre", "3 significant figure", "no significant figure"],
+    answer: 2
+  },
+  {
+    q: "    200 has     ",
+    options: ["0 significant figure", "1 significant figure", "2 significant figure", "3 significant figure"],
+    answer: 1
+  },
+  {
+    q: "10 mm",
+    options: ["1ft", "1m", "1cm", "1km"],
+    answer: 2
+  },
+  {
+    q: "The branch of physics thst mainly concerned with the laws of motion called",
+    options: ["mechanics", "astrophysics", "thermodynamics", "geo physics"],
+    answer: 0
+  },
+  {
+    q: "The scalars quantities have a suitable unit and",
+    options: ["Magnitude", "direction", "both a and b", "n.o.t"],
+    answer: 0
+  },
+   {
+    q: "which one is a vector quantity.",
+    options: ["mass", "weight", "time", "temperature"],
+    answer: 1
+  },
+   {
+    q: "which one is a scalar quantity..",
+    options: ["Time", "velocity", "Force", "Acceleration"],
+    answer: 0
+  },
+   {
+    q: "Distance is a ______________ quantity.",
+    options: ["vector", "scalar", "both a and b", "n.o.t"],
+    answer: 1
+  },
+   {
+    q: "its S.I unit is meter.",
+    options: ["displacement", "distance","both a and b", "n.o.t"],
+    answer: 1
+  },
+   {
+    q: "Newton's Firest Law of motion is also known asthe law of.",
+    options: ["speed", "rest", "inertia", "force"],
+    answer: 2
+  },
+   {
+    q: "which of the following material is more elastic.",
+    options: ["rubber", "glass", "steel", "wood"],
+    answer: 2
+  },
+   {
+    q: "Gravitaional field of earth is directed________.",
+    options: ["towards the earth", "towards the sun", "towards the moon", "away from the earth"],
+    answer: 0
+  },
+   {
+    q: "__________ was the first scientist who gave the concept of gravitaion.",
+    options: ["Einstein", "Newton", "Faraday", "Maxwell"],
+    answer: 1
+  },
+   {
+    q: "Gravitaional force is always.",
+    options: ["attractive", "repulsive", "n.o.t", "both"],
+    answer: 0
+  },
+   {
+    q: "numerical value of ________ remains constant every where.",
+    options: ["g", "G", "F", "W"],
+    answer: 1
+  },
+   {
+    q: "Spring balance is used to measure___________.",
+    options: ["mass", "weight ", "Elasticity", "density"],
+    answer: 1
+  },
+   {
+    q: "__________ is a natural stalite.",
+    options: ["earth", "jupiter", "moon", "mars"],
+    answer: 2
+  },
+   {
+    q: "____________ are used to pull statlite into orbits.",
+    options: ["helicopter", "aeroplane", "rocket", "n.o.t"],
+    answer: 2
+  },
+   
+
+   {
+    q: "A burning candle is a exam ple of ____________ state of matter.",
+    options: ["liquid", "gas", "solid", "All three state"],
+    answer: 3
+  },
+   {
+    q: "A solid can _______________.",
+    options: ["have a fixed shape", "be easily compressed", "take a shape of container", "have freely moving molecule"],
+    answer: 0
+  },
+   {
+    q: "During which process a gas become a liquid____________",
+    options: ["melting", "freezing ", "condensing", "boiling"],
+    answer: 2
+  },
+   {
+    q: "States of matter are.",
+    options: ["one", "three", "five", "six"],
+    answer: 1
+  },
+   {
+    q: "which of the following is not a unit of pressure.",
+    options: ["pascal", "bar", "Atmosphere", "Newton"],
+    answer: 3
+  },
+   {
+    q: "Force has.",
+    options: ["only magnitude", "only direction", "both magnitude and direction", "n.o.t"],
+    answer: 2
+  },
+   {
+    q: "A body is in equilibrium when it has.",
+    options: ["uniform speed", "uniform acceleration", "both a and b", "zero acceleration"],
+    answer: 3
+  },
+   {
+    q: "it is a self adjusting force.",
+    options: ["centrifugal force", "centripetal force", "torque", "friction"],
+    answer: 3
+  },
+
+   {
+    q: "The S.I unit of force is",
+    options: ["Kilogram", "Ampere", "candela", "Newton"],
+    answer: 3
+  },
+
+  {
+   q: "Newton's gravitational law hold between every two object on the____________.",
+    options: ["on Moon", "on Earth", "on jupiter", "on universe"],
+    answer: 3
+  },
+   {
+    q: "The amount of heat neede to convert a substance from liquid to gas is called_________.",
+    options: ["Heat of vaporization", "specific heat","latent heat of fusion", "All"],
+    answer: 0
+  },
+   {
+    q: "Melting point of an ice is normalatmospheric pressure is ____________________.",
+    options: ["0Celcius", "O Kelvin", "100 celcius", "both a and b"],
+    answer: 0
+  },
+   {
+    q: "A communication satellite completes its one revolution around the earth in _______ hours.",
+    options: ["6", "12", "18", "24"],
+    answer: 3
+  },
+   
+    
+      {
+    q: "Newton's law of gravitaion consistent with Newton's________________ law of motion.",
+    options: ["1st", "2nd", "3rd", "All of them"],
+    answer: 2
+  },
+   {
+    q: "Linear thermal expension of a solid depends upon_________________.",
+    options: ["change in temperature", "original length", "properties of material", "all of these"],
+    answer: 3
+  },
+   {
+    q: "Heat capacity is the product of mass and ______________.",
+    options: ["Boiling point", "freezing point ", "Energy", "Specific heat of material"],
+    answer: 3
+  },
+
+];
+
+function startQuiz() {
+    let name = document.getElementById("username").value;
+
+    if (name.trim() === "") {
+        alert("Please enter your name before starting.");
+        return;
+    }
+
+    document.getElementById("quizArea").classList.remove("hidden");
+    document.getElementById("submitBtn").classList.remove("hidden");
+
+    let quizDiv = document.getElementById("quizArea");
+
+    mcqs.forEach((mcq, index) => {
+        quizDiv.innerHTML += `
+        <div class="question">
+            <p><b>${index + 1}. ${mcq.q}</b></p>
+            ${mcq.options
+            .map((opt, i) => 
+                `<button onclick="selectOption(${index}, ${i}, this)">${opt}</button> `
+            ).join("")}
+            <input type="hidden" id="answer${index}" value="">
+        </div>
+        `;
+    });
+}
+
+function selectOption(questionIndex, optionIndex, btn) {
+    document.getElementById("answer" + questionIndex).value = optionIndex;
+
+    // Highlight selected button
+    let parent = btn.parentElement;
+    let allButtons = parent.querySelectorAll("button");
+    allButtons.forEach(b => b.style.background = "#fff");
+
+    btn.style.background = "#90ee90"; // light green
+}
+
+function submitQuiz() {
+    let name = document.getElementById("username").value;
+    let total = mcqs.length;
+    let right = 0;
+    let wrong = 0;
+
+    mcqs.forEach((mcq, index) => {
+        let selected = document.getElementById("answer" + index).value;
+        if (selected === "") {
+            wrong++;  // unattempted counted as wrong
+        } else if (Number(selected) === mcq.answer) {
+            right++;
+        } else {
+            wrong++;
+        }
+    });
+
+    document.getElementById("result").classList.remove("hidden");
+    document.getElementById("result").innerHTML =
+        `<b>Name:</b> ${name}<br>
+         <b>Total Questions:</b> ${total}<br>
+         <b>Correct Answers:</b> ${right}<br>
+         <b>Wrong Answers:</b> ${wrong}<br>
+         <b>Your Marks:</b> ${right} / ${total}`;
+}
+</script>
+
+</body>
+</html> 
+    
+</body>
+</html>
